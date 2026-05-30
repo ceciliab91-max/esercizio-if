@@ -1,12 +1,20 @@
-console.log("file main.js")
+console.log("File: main.js");
 
-const = prompt ("controlla temperatura esterna attuale")
-if (num </= 15°C)
-console.log(se piove "Metti impermeabile"
-)
-    (
+let temperaturaEsterna = prompt("Quanti gradi ci sono fuori?");
+let temp = Number(temperaturaEsterna);
+let piove = prompt("Sta piovendo? (si/no)");
 
-    else "Metti giacca")
+if
+    (temp < 15 && piove === "si") {
+    console.log("Metti impermeabile");
+}
 
-console.log(se la temperatura è >= 15°C stampa "Vai leggero")
+else if (temp < 15 && piove === "no") {
+    console.log("Metti giacca")
 
+}
+
+else {
+    let temp = 15;
+    console.log("Vai leggero!");
+}
